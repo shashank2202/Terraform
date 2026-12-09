@@ -1,0 +1,7 @@
+---
+- hosts: localhost
+  connection: local
+  tasks:
+    - name: Check that index.html was pulled
+      stat:
+        path: /var/projects/ansible-git/index.html
